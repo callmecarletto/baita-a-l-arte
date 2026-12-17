@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locanda Baita a l'Arte · San Gregorio nelle Alpi · Villa del primo Novecento</title>
+<meta name="description" content="Locanda Baita a l'Arte: una villa del primo Novecento alle porte del Parco Nazionale delle Dolomiti Bellunesi. Pasta fatta a mano, cacciagione, due sommelier in famiglia, cerimonie.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f5efe2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f5efe2;--cream2:#ece3d0;--forest:#1f3326;--forest2:#2c4735;--ochre:#c7873b;--ember:#a4492a;--ink:#1d2420;--muted:#646a5f;--line:#d9cfb9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:400 1rem/1.72 Figtree,system-ui,sans-serif;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:.01em}
+h1 em,h2 em{font-family:Lora,serif;font-style:italic;color:var(--ember);letter-spacing:0}
+.wrap{width:min(1200px,100% - 2.6rem);margin-inline:auto}
+.lbl{font:600 .72rem/1.5 Figtree,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--forest2)}
+.orn{display:block;width:64px;height:12px;margin:.9rem 0;color:var(--ochre)}
+.demo{background:var(--forest);color:#d8dccf;font-size:.74rem;text-align:center;padding:.45rem 1rem}
+.demo b{color:#fff;font-weight:600}
+@media(max-width:620px){.demo .l{display:none}}
+@media(min-width:621px){.demo .s{display:none}}
+header{position:sticky;top:0;z-index:50;background:rgba(245,239,226,.95);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.brand{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.brand img{height:54px;width:auto;border-radius:4px}
+.brand span{font-family:Marcellus,serif;font-size:1.2rem}
+.brand img+span{display:none}
+nav.main{display:flex;gap:1.7rem;font-size:.88rem}
+nav.main a{text-decoration:none;color:var(--muted)}
+nav.main a:hover{color:var(--ember)}
+.tel{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:600;font-size:.88rem;border:1.5px solid var(--forest);border-radius:99px;padding:.6rem 1rem}
+.tel svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+@media(max-width:960px){nav.main{display:none}}
+@media(max-width:520px){.tel span{display:none}.tel{padding:.65rem}}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr 1fr;min-height:calc(100vh - 104px);max-height:880px}
+.hero .ph{position:relative;margin:1.3rem 0 1.3rem 1.3rem;border-radius:6px;overflow:hidden;background:var(--cream2)}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .ph::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.55);border-radius:3px;pointer-events:none}
+.hero .tx{display:flex;flex-direction:column;justify-content:center;padding:clamp(2rem,5vw,4.5rem)}
+.hero h1{font-size:clamp(2.4rem,4.6vw,4.3rem)}
+.hero p.sub{color:var(--muted);font-size:1.08rem;margin-top:1.3rem;max-width:30rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.5rem;border-radius:99px;text-decoration:none;font-weight:600;font-size:.92rem;transition:background .2s,color .2s}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9}
+.btn.f{background:var(--forest);color:var(--cream)}.btn.f:hover{background:var(--ember)}
+.btn.o{border:1.5px solid var(--forest);color:var(--forest)}.btn.o:hover{background:var(--forest);color:var(--cream)}
+.btn.e{background:var(--ochre);color:#1d1408}.btn.e:hover{background:#dc9b4d}
+.fire{display:flex;align-items:center;gap:1rem;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.fire .v{width:84px;height:84px;border-radius:50%;overflow:hidden;flex:none;background:#2a1408 url(assets/hero.jpg) center/cover;box-shadow:0 0 0 4px var(--cream),0 0 0 5px var(--ochre)}
+.fire video{width:100%;height:100%;object-fit:cover}
+.fire p{font-family:Lora,serif;font-style:italic;font-size:1.05rem;line-height:1.4}
+.fire small{display:block;font:500 .78rem Figtree,sans-serif;color:var(--muted);font-style:normal;margin-top:.2rem}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0;max-height:none}.hero .ph{margin:1rem 1rem 0;height:56vh;min-height:320px}.hero .tx{padding:2.2rem 1.3rem 3rem}}
+/* famiglia */
+.fam{background:var(--forest);color:var(--cream)}
+.fam .lbl{color:var(--ochre)}
+.fam h2 em{color:#e2a764}
+.fg{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.big{font-family:Marcellus,serif;font-size:clamp(6rem,16vw,12rem);line-height:.85;color:#e2a764}
+.big small{display:block;font:500 .9rem Figtree,sans-serif;color:#c9cfc0;letter-spacing:.1em;margin-top:1rem;text-transform:uppercase}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.trio div{border-top:1px solid rgba(245,239,226,.25);padding-top:1rem}
+.trio b{display:block;font-family:Marcellus,serif;font-weight:400;font-size:1.6rem}
+.trio span{color:#c9cfc0;font-size:.9rem}
+.fam p.lead{color:#d6dbcd}
+@media(max-width:860px){.fg{grid-template-columns:1fr}}
+section{padding:clamp(4.5rem,10vw,8rem) 0}
+.h2{font-size:clamp(2.1rem,4.4vw,3.5rem);margin-bottom:1.1rem}
+.lead{color:var(--muted);font-size:1.06rem;max-width:36rem}
+/* stagioni */
+.seas .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.5rem}
+.sw{display:inline-flex;background:var(--cream2);border-radius:99px;padding:5px}
+.sw button{border:0;background:none;font:600 .9rem Figtree,sans-serif;padding:.75rem 1.4rem;border-radius:99px;cursor:pointer;color:var(--muted);display:flex;align-items:center;gap:.5rem}
+.sw button[aria-selected=true]{background:var(--forest);color:var(--cream)}
+.pane{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:auto auto;gap:1rem;margin-top:2.4rem}
+.pane[hidden]{display:none}
+.pane .ph{border-radius:6px;overflow:hidden;background:var(--cream2)}
+.pane .ph img{width:100%;height:100%;object-fit:cover}
+.pane .ph:first-child{grid-row:span 2;min-height:520px}
+.pane .ph:nth-child(2){aspect-ratio:4/3}
+.pane .txt{background:#fff;border-radius:6px;padding:1.8rem}
+.pane .txt h3{font-size:1.6rem;margin-bottom:.6rem}
+.pane .txt p{color:var(--muted)}
+@media(max-width:860px){.pane{grid-template-columns:1fr}.pane .ph:first-child{grid-row:auto;min-height:0;aspect-ratio:4/3}}
+/* cucina */
+.kit{background:var(--cream2)}
+.kg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.6rem}
+.kc{background:var(--cream);border-radius:6px;overflow:hidden}
+.kc .ph{aspect-ratio:4/5;overflow:hidden}
+.kc .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.kc:hover .ph img{transform:scale(1.04)}
+.kc .t{padding:1.4rem 1.4rem 1.6rem}
+.kc h3{font-size:1.45rem;margin-bottom:.4rem}
+.kc p{color:var(--muted);font-size:.95rem}
+@media(max-width:860px){.kg{grid-template-columns:1fr}.kc .ph{aspect-ratio:16/11}}
+/* sommelier */
+.som{position:relative;color:var(--cream);background:#111 url(assets/vino.jpg) center/cover;padding:0}
+.som::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,31,24,.92) 0%,rgba(20,31,24,.65) 50%,rgba(20,31,24,.1) 100%)}
+.som .wrap{position:relative;padding:clamp(5rem,12vw,9rem) 0}
+.som .lbl{color:var(--ochre)}
+.som h2{font-size:clamp(2.3rem,5vw,4rem);max-width:15ch}
+.som h2 em{color:#e2a764}
+.som p{max-width:30rem;color:#dde1d6;margin-top:1rem}
+/* cerimonie */
+.cg{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.cg .ph{border-radius:200px 200px 6px 6px;overflow:hidden;aspect-ratio:3/4;background:var(--cream2)}
+.cg .ph img{width:100%;height:100%;object-fit:cover}
+.ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.7rem;margin:1.8rem 0 2rem}
+.ev span{border:1px solid var(--line);background:#fff;border-radius:6px;padding:1rem;font-family:Marcellus,serif;font-size:1.1rem}
+.ev span small{display:block;font:500 .78rem Figtree,sans-serif;color:var(--muted)}
+@media(max-width:860px){.cg{grid-template-columns:1fr}.cg .ph{max-width:340px;width:100%;margin:0 auto}}
+/* orari timeline */
+.when{background:#fff}
+.tl{margin-top:2.4rem}
+.axis,.row{display:grid;grid-template-columns:7.5rem 1fr;align-items:center;gap:1rem}
+.axis .sc{position:relative;height:1.4rem;font-size:.72rem;color:var(--muted)}
+.axis .sc span{position:absolute;transform:translateX(-50%)}
+.row{padding:.55rem 0;border-bottom:1px solid #eee5d3}
+.row b{font-weight:600;font-size:.95rem}
+.row.today b{color:var(--ember)}
+.row.today b::after{content:" · oggi";font-weight:400;font-size:.8rem}
+.track{position:relative;height:34px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/14 - 1px),#efe8d9 calc(100%/14 - 1px) calc(100%/14));border-radius:6px}
+.bar{position:absolute;top:4px;bottom:4px;border-radius:5px}
+.bar.loc{background:#f0dcbd}
+.bar.cuc{background:var(--forest);top:9px;bottom:9px;color:#fff;font-size:.68rem;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.closed{font-size:.85rem;color:var(--muted);padding-left:.4rem;line-height:34px}
+.now{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ember)}
+.legend{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.4rem;font-size:.86rem;color:var(--muted)}
+.legend i{display:inline-block;width:22px;height:10px;border-radius:3px;margin-right:.5rem;vertical-align:middle}
+.st{display:inline-flex;align-items:center;gap:.6rem;font-weight:600;margin-top:.4rem}
+.dot{width:10px;height:10px;border-radius:50%;background:#b8ae9b}
+.dot.on{background:#3b8a55;box-shadow:0 0 0 5px rgba(59,138,85,.16)}
+@media(max-width:700px){.axis,.row{grid-template-columns:3.2rem 1fr;gap:.5rem}.row b{font-size:.8rem}.row.today b::after{content:""}.axis .sc span:nth-child(even){display:none}.bar.cuc{font-size:0}}
+/* dove */
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem)}
+.contacts{display:grid;gap:.7rem;margin-top:1.8rem}
+.contacts a{display:flex;gap:.9rem;align-items:center;text-decoration:none;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:8px;background:#fff;overflow-wrap:anywhere}
+.contacts a:hover{border-color:var(--forest)}
+.contacts svg{width:20px;height:20px;fill:none;stroke:var(--forest);stroke-width:1.7;flex:none}
+.contacts small{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.map{border-radius:6px;overflow:hidden;min-height:420px;background:var(--cream2)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0}
+@media(max-width:860px){.dg{grid-template-columns:1fr}.map,.map iframe{min-height:320px}}
+footer{background:var(--forest);color:#bfc6b6;font-size:.85rem;padding:3rem 0 6.5rem;text-align:center}
+footer img{height:70px;margin:0 auto 1rem;border-radius:4px}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1fr 1fr 1fr;background:var(--forest);padding-bottom:env(safe-area-inset-bottom)}
+.mbar a{display:flex;flex-direction:column;align-items:center;gap:.2rem;padding:.7rem 0;color:var(--cream);text-decoration:none;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase}
+.mbar a:first-child{background:var(--ochre);color:#1d1408}
+.mbar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7}
+@media(max-width:860px){.mbar{display:grid}}
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="orn" viewBox="0 0 64 12"><path d="M0 6h24M40 6h24" stroke="currentColor" stroke-width="1"/><path d="M32 1l5 5-5 5-5-5z" fill="none" stroke="currentColor" stroke-width="1"/></symbol></svg>
+<div class="demo" role="note">Anteprima proposta da <b>Carlo Popescu</b><span class="l"> · non è il sito ufficiale di Locanda Baita a l'Arte</span><span class="s"> · non ufficiale</span></div>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="Locanda Baita a l'Arte" onerror="this.remove()"><span>Baita a l'Arte</span></a>
+    <nav class="main" aria-label="Sezioni"><a href="#famiglia">La famiglia</a><a href="#stagioni">La villa</a><a href="#cucina">La cucina</a><a href="#cerimonie">Cerimonie</a><a href="#orari">Orari</a><a href="#dove">Dove</a></nav>
+    <a class="tel" href="tel:+390437800124"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>0437 800124</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="ph"><img src="assets/own/villa-montagne.jpg" alt="La villa della Locanda Baita a l'Arte con le Dolomiti alle spalle" fetchpriority="high"></div>
+  <div class="tx rv">
+    <span class="lbl">San Gregorio nelle Alpi · Dolomiti Bellunesi</span>
+    <svg class="orn"><use href="#orn"/></svg>
+    <h1>Una villa del primo Novecento, <em>e il camino acceso.</em></h1>
+    <p class="sub">Alle porte del Parco Nazionale, affacciata sulla valle del Piave: pasta tirata a mano, la cucina del bosco e due sommelier in famiglia a scegliere il vino con voi.</p>
+    <div class="btns">
+      <a class="btn f" href="tel:+390437800124"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Prenota un tavolo</a>
+      <a class="btn o" href="#cerimonie">Organizza una festa</a>
+    </div>
+    <div class="fire"><div class="v"><video id="hv" muted playsinline loop preload="none" poster="assets/hero.jpg" aria-hidden="true"></video></div><p>D'inverno, una sala con il camino e una con la stufa.<small>Il posto più caldo della valle.</small></p></div>
+  </div>
+</section>
+
+<section class="fam" id="famiglia">
+  <div class="wrap fg">
+    <div class="big rv">100<span style="font-size:.5em">+</span><small>anni di mestiere, in tre</small></div>
+    <div class="rv">
+      <span class="lbl">La famiglia</span>
+      <h2 class="h2" style="margin-top:.8rem">Dal 1993, <em>la nostra casa è la vostra.</em></h2>
+      <p class="lead">Dino, Anna e Roberto hanno passato la vita tra cucina e sala. Dal 1993 portano tutto quello che sanno in questa casa padronale, con due sommelier professionisti in famiglia.</p>
+      <div class="trio"><div><b>Dino</b><span>a tavola dal 1966</span></div><div><b>Anna</b><span>dal 1972</span></div><div><b>Roberto</b><span>dal 1990</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seas" id="stagioni">
+  <div class="wrap">
+    <div class="top rv">
+      <div><span class="lbl">La villa</span><h2 class="h2" style="margin:.8rem 0 0">Ogni stagione <em>ha la sua sala.</em></h2></div>
+      <div class="sw" role="tablist" aria-label="Stagione">
+        <button role="tab" aria-selected="true" data-s="inv">❄ Inverno</button><button role="tab" aria-selected="false" data-s="est">☀ Estate</button>
+      </div>
+    </div>
+    <div class="pane rv" data-p="inv">
+      <div class="ph"><img src="assets/own/sala-camino.jpg" alt="La sala con il grande camino" loading="lazy"></div>
+      <div class="ph"><img src="assets/own/camino-vini.jpg" alt="Il camino con le bottiglie sulla mensola" loading="lazy"></div>
+      <div class="txt"><h3>Camino e stufa</h3><p>Due sale sotto le travi di legno: una con il grande camino, l'altra con la stufa sempre accesa. Fuori la valle sotto la neve, dentro una cena lunga.</p></div>
+    </div>
+    <div class="pane" data-p="est" hidden>
+      <div class="ph"><img src="assets/own/terrazza-ombrelloni.jpg" alt="La terrazza con gli ombrelloni" loading="lazy"></div>
+      <div class="ph"><img src="assets/own/giardino.jpg" alt="Il giardino della villa" loading="lazy"></div>
+      <div class="txt"><h3>Terrazza e giardino</h3><p>Nelle sere d'estate si cena all'aperto, tra il giardino e la vista sulla valle del Piave, con le Dolomiti Bellunesi alle spalle.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="kit" id="cucina">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">La cucina</span><h2 class="h2" style="margin-top:.8rem">Dalle mani, dal bosco, <em>dalla valle.</em></h2><p class="lead">Ingredienti freschi, di stagione e del posto, erbe aromatiche fini, pane e dolci fatti in casa. Una cucina classica, con qualche proposta più leggera e qualche novità.</p></div>
+    <div class="kg">
+      <article class="kc rv"><div class="ph"><img src="assets/own/mezzelune.jpg" alt="Mezzelune ripiene fatte a mano" loading="lazy"></div><div class="t"><h3>Pasta fatta a mano</h3><p>Tagliatelle, ravioloni, mezzelune e gnocchi, tirati in casa.</p></div></article>
+      <article class="kc rv"><div class="ph"><img src="assets/bosco.jpg" alt="Bosco di montagna nelle Dolomiti" loading="lazy"></div><div class="t"><h3>Il bosco nel piatto</h3><p>La cacciagione: cinghiale e daino, cucinati come vuole la tradizione di montagna.</p></div></article>
+      <article class="kc rv"><div class="ph"><img src="assets/own/polenta-schiz.jpg" alt="Polenta e schiz al tegame" loading="lazy"></div><div class="t"><h3>Sapori bellunesi</h3><p>Lo schiz con la polenta e i piatti di casa delle nostre valli.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="som">
+  <div class="wrap rv">
+    <span class="lbl">Due sommelier in famiglia</span>
+    <h2 style="margin-top:.8rem">Il vino giusto, <em>ve lo raccontiamo noi.</em></h2>
+    <p>Diteci cosa vi va stasera: vi proponiamo l'abbinamento, bicchiere dopo bicchiere, con i consigli di chi il vino lo studia da una vita.</p>
+  </div>
+</section>
+
+<section id="cerimonie">
+  <div class="wrap cg">
+    <div class="ph rv"><img src="assets/own/tavola-cerimonie.jpg" alt="Tavolata imperiale apparecchiata per una cerimonia" loading="lazy"></div>
+    <div class="rv">
+      <span class="lbl">Eventi e cerimonie</span>
+      <h2 class="h2" style="margin-top:.8rem">I giorni importanti, <em>in una casa vera.</em></h2>
+      <p class="lead">Le sale della villa, il giardino e la terrazza per festeggiare con chi volete bene. Il menu lo costruiamo insieme.</p>
+      <div class="ev"><span>Matrimoni<small>ricevimenti</small></span><span>Comunioni<small>e cresime</small></span><span>Battesimi<small>pranzi in famiglia</small></span><span>Anniversari<small>e compleanni</small></span><span>Aziende<small>cene e incontri</small></span></div>
+      <div class="btns" style="margin-top:0"><a class="btn e" href="mailto:andrea47_1@libero.it?subject=Richiesta%20preventivo%20evento">Chiedi un preventivo</a><a class="btn o" href="tel:+393478492610">Cellulare 347 849 2610</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="when" id="orari">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Orari</span><h2 class="h2" style="margin-top:.8rem">Quando aprite, <em>e quando si mangia.</em></h2>
+    <span class="st"><span class="dot" id="dot"></span><span id="now">&nbsp;</span></span></div>
+    <div class="tl rv" id="tl"></div>
+    <div class="legend"><span><i style="background:#f0dcbd"></i>Locale aperto</span><span><i style="background:var(--forest)"></i>Cucina aperta</span><span>Chiuso lunedì e martedì · orari indicativi, meglio prenotare</span></div>
+  </div>
+</section>
+
+<section id="dove">
+  <div class="wrap dg">
+    <div class="rv">
+      <span class="lbl">Dove siamo</span>
+      <h2 class="h2" style="margin-top:.8rem">Via Belvedere, <em>il nome dice tutto.</em></h2>
+      <p class="lead">Via Belvedere 43, 32030 San Gregorio nelle Alpi (BL), alle porte del Parco Nazionale delle Dolomiti Bellunesi.</p>
+      <div class="contacts">
+        <a href="tel:+390437800124"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefono</small>0437 800124</span></a>
+        <a href="tel:+393478492610"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Cellulare</small>347 849 2610</span></a>
+        <a href="mailto:andrea47_1@libero.it"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span><small>Email</small>andrea47_1@libero.it</span></a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Locanda+Baita+a+l%27Arte+Via+Belvedere+43+San+Gregorio+nelle+Alpi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Indicazioni</small>Apri il percorso in Google Maps</span></a>
+      </div>
+    </div>
+    <div class="map rv"><iframe title="Mappa" loading="lazy" src="https://maps.google.com/maps?q=Locanda%20Baita%20a%20l%27Arte%2C%20Via%20Belvedere%2043%2C%20San%20Gregorio%20nelle%20Alpi&amp;z=14&amp;output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/logo.png" alt="Locanda Baita a l'Arte" onerror="this.remove()">
+  <p>Locanda Baita a l'Arte · Via Belvedere 43, 32030 San Gregorio nelle Alpi (BL) · 0437 800124</p>
+  <p style="margin-top:.6rem;opacity:.8">Anteprima realizzata da Carlo Popescu come proposta. Foto della villa e dei piatti dal sito attuale; video e due foto da archivi gratuiti (Pexels, Mixkit).</p>
+</footer>
+
+<nav class="mbar" aria-label="Azioni rapide">
+  <a href="tel:+390437800124"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Prenota</a>
+  <a href="#orari"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Orari</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Locanda+Baita+a+l%27Arte+Via+Belvedere+43+San+Gregorio+nelle+Alpi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Mappa</a>
+</nav>
+
+<script>
+(function(){
+var A=10,B=24;
+var D={1:{l:[],c:[]},2:{l:[],c:[]},3:{l:[[17.5,23]],c:[[20,21.5]]},4:{l:[[17.5,23]],c:[[20,21.5]]},5:{l:[[17.5,23]],c:[[20,21.5]]},6:{l:[[11,23.5]],c:[[12.5,14],[20,21.5]]},0:{l:[[10.5,18.5]],c:[[12.5,14]]}};
+var N={1:"Lunedì",2:"Martedì",3:"Mercoledì",4:"Giovedì",5:"Venerdì",6:"Sabato",0:"Domenica"},S={1:"Lun",2:"Mar",3:"Mer",4:"Gio",5:"Ven",6:"Sab",0:"Dom"};
+function fmt(h){var m=Math.round((h%1)*60);return Math.floor(h)+":"+(m<10?"0":"")+m}
+function pc(h){return((h-A)/(B-A)*100).toFixed(2)+"%"}
+var o={};new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).forEach(function(x){o[x.type]=x.value});
+var d=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday),h=(+o.hour%24)+(+o.minute)/60;
+var m=innerWidth<700,s='<div class="axis"><span></span><div class="sc">';
+for(var t=A;t<=B;t+=2)s+='<span style="left:'+pc(t)+'">'+t+'</span>';s+='</div></div>';
+[1,2,3,4,5,6,0].forEach(function(k){var x=D[k];s+='<div class="row'+(k===d?" today":"")+'"><b>'+(m?S[k]:N[k])+'</b><div class="track">';
+if(!x.l.length)s+='<span class="closed">Chiuso</span>';
+x.l.forEach(function(r){s+='<div class="bar loc" style="left:'+pc(r[0])+';width:calc('+pc(r[1])+' - '+pc(r[0])+')" title="Locale '+fmt(r[0])+'–'+fmt(r[1])+'"></div>'});
+x.c.forEach(function(r){s+='<div class="bar cuc" style="left:'+pc(r[0])+';width:calc('+pc(r[1])+' - '+pc(r[0])+')" title="Cucina '+fmt(r[0])+'–'+fmt(r[1])+'">'+fmt(r[0])+'–'+fmt(r[1])+'</div>'});
+if(k===d&&h>=A&&h<=B)s+='<span class="now" style="left:'+pc(h)+'"></span>';
+s+='</div></div>'});
+document.getElementById("tl").innerHTML=s;
+var x=D[d],lo=x.l.some(function(r){return h>=r[0]&&h<r[1]}),co=x.c.some(function(r){return h>=r[0]&&h<r[1]}),txt;
+if(co)txt="Cucina aperta ora";
+else if(lo){var nx=x.c.filter(function(r){return r[0]>h})[0];txt="Locale aperto"+(nx?" · la cucina apre alle "+fmt(nx[0]):" · cucina chiusa")}
+else{var nd=d,k=0,f=null;while(k<8&&!f){D[nd].c.forEach(function(r){if(!f&&(k>0||r[0]>h))f=[nd,r[0],k]});nd=(nd+1)%7;k++}
+txt="Ora chiuso"+(f?" · si mangia "+(f[2]===0?"oggi":f[2]===1?"domani":N[f[0]].toLowerCase())+" dalle "+fmt(f[1]):"")}
+document.getElementById("now").textContent=txt;document.getElementById("dot").className="dot"+(co?" on":"");
+document.querySelectorAll(".sw button").forEach(function(b){b.onclick=function(){document.querySelectorAll(".sw button").forEach(function(y){y.setAttribute("aria-selected",y===b)});document.querySelectorAll(".pane").forEach(function(p){p.hidden=p.dataset.p!==b.dataset.s;if(!p.hidden)p.classList.add("on")})}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+var v=document.getElementById("hv"),c=navigator.connection||{};
+if(!(c.saveData||/2g/.test(c.effectiveType||"")||matchMedia("(prefers-reduced-motion:reduce)").matches)){v.src="assets/hero-m.mp4";v.play().catch(function(){})}
+})();
+</script>
+</body>
+</html>
